@@ -1,91 +1,45 @@
-<h1 align="center">Hi 👋, I'm Arbaz Awan</h1>
-<h3 align="center">Building Practical AI & ML Systems</h3>
+# Arbaz Ahmed Awan
 
----
+AI engineer. I build LLM agents, RAG systems, voice agents and the backends that keep them running in production.
 
-##  About Me:
+Currently AI Associate at Mobilink Bank (VEON group). Previously Generative AI Engineer at Fomi (US). CS graduate, GIK Institute.
 
-AI Engineer specializing in LLM applications, AI agents, and cloud-native system design. Experienced in building end-to-end AI solutions using modern ML frameworks, APIs, and AWS infrastructure, with a strong focus on turning models into reliable, production-grade systems.
+Open to contract and white-label work: agent builds, automation, integrations and AI features inside existing products.
 
-I work across the full lifecycle from designing system architecture and integrating foundation models to deploying scalable backend services and optimizing performance in real-world environments. I enjoy building AI products that are not just experimental, but stable, maintainable, and actually useful at scale.
+## Selected work
 
-Open to opportunities where I can contribute to building impactful AI systems, solve complex engineering problems, and ship real-world applications that combine intelligence with strong software engineering practices.
-##  Freelance Services I Offer:
+**Veonverse (VEON)**
+.NET (C#) backend for VEON's talent platform, serving 20,000+ users. Cuts hiring time by about 3 hours per hire, and its community feature raised the hiring rate by 10%. Private, built for VEON.
 
-- Full Stack Web Development (React, Node.js, Express, Flask)  
-- API Integration & Automation (REST, OpenAI, Hugging Face)  
-- AI & Machine Learning Solutions  
-- NLP & Computer Vision Applications  
-- Data Analysis, Dashboards & Visualization  
-- Cloud Deployment (AWS, Firebase)  
-- Graphic Design & Branding (Posters, Banners, Social Media)
+**[RAG Orchestrator](https://github.com/ar-baazaja/RAG-Orchestrator)**
+Multi-source RAG over PDFs, web pages and SQL with LLM query routing, hybrid search (vector + BM25), cross-encoder re-ranking and a RAGAS evaluation pipeline that scores answer faithfulness.
+`Python` `FastAPI` `LangChain` `FAISS`
 
----
+**[Power BI Dashboard Agent](https://github.com/ar-baazaja/Power-BI-Dashboard-Agent)**
+Natural-language BI agent that builds dashboards, transforms data, answers questions about it and exports to Power BI.
+`Python` `FastAPI` `React` `Gemini / Ollama`
 
-## 🌐 Socials:
+**[AuditAgent](https://github.com/ar-baazaja/AuditAgent)**
+Multi-agent SOC 2 and HIPAA compliance platform: an evidence-collector agent, an evaluator agent, LLM gap analysis against company policy and auto-generated remediation tickets.
+`Next.js` `FastAPI` `Supabase + pgvector` `Gemini`
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/arbaz-awan)  
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arbazawan.dev@gmail.com)
+**[Admission Lead Agent](https://github.com/ar-baazaja/Admission-Lead-Agent)** · [live demo](https://admission-lead-agent.vercel.app)
+AI admissions assistant for study-abroad consultancies: qualifies and scores the student, books a counsellor call and writes a handoff summary with follow-ups.
 
----
+**Voice agents and automation (client work, private)**
+Phone agents on Vapi, Twilio and ElevenLabs that book, qualify and update records. An n8n lead-generation pipeline for prospect discovery, enrichment and verified email lookup that saves about 5 hours of manual work a day.
 
-## 💻 Tech Stack:
+**[Razion Labs website](https://github.com/ar-baazaja/Razion-Labs)**
+Production Next.js 16 site for a software company, with WebGL backgrounds, motion and a contact flow.
 
-<div align="left">
-<img src="https://img.shields.io/badge/C-blue?style=for-the-badge&logo=c&logoColor=white"/>
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+## Stack
 
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
-<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white"/>
+**AI:** LLM agents, RAG, LangChain, MCP (Claude), OpenAI, Gemini, Hugging Face, FAISS, pgvector, Ollama
+**Voice and automation:** Vapi, Twilio, ElevenLabs, n8n, Zapier
+**Backend:** Python (FastAPI, Flask), .NET (C#), Node.js, PostgreSQL, Supabase, MongoDB
+**Frontend:** React, Next.js, TypeScript, Tailwind
+**Cloud:** AWS (Lambda, S3, EC2, API Gateway), Vercel, Docker
 
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white"/>
-<img src="https://img.shields.io/badge/S3-orange?style=for-the-badge&logo=amazon-s3&logoColor=white"/>
-<img src="https://img.shields.io/badge/Lambda-yellow?style=for-the-badge&logo=aws-lambda&logoColor=black"/>
-<img src="https://img.shields.io/badge/EC2-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white"/>
-<img src="https://img.shields.io/badge/API%20Gateway-FF4F8B?style=for-the-badge&logo=amazon-aws&logoColor=white"/>
+## Contact
 
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socket.io&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-<img src="https://img.shields.io/badge/FAISS-0052CC?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Zapier-FF4A00?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-<img src="https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=adobe-photoshop&logoColor=white"/>
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Zapier-FF4A00?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/ElevenLabs-1A1A1A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobe-photoshop&logoColor=white"/>
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white"/>
-<img src="https://img.shields.io/badge/Premiere%20Pro-9999FF?style=for-the-badge&logo=adobe-premiere-pro&logoColor=white"/>
-<img src="https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobe-illustrator&logoColor=white"/>
-<img src="https://img.shields.io/badge/DaVinci%20Resolve-233A51?style=for-the-badge&logo=davinciresolve&logoColor=white"/>
-</div>
-
----
-
-
+arbazawan2004@gmail.com · [LinkedIn](https://linkedin.com/in/arbaz-awan)
